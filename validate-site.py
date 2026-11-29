@@ -75,6 +75,8 @@ ROUTES = {
     "/en/guides/live-photo-cover/": ("en/guides/live-photo-cover/index.html", "en"),
     "/guides/live-photo-effects/": ("guides/live-photo-effects/index.html", "zh-CN"),
     "/en/guides/live-photo-effects/": ("en/guides/live-photo-effects/index.html", "en"),
+    "/guides/live-photo-save-as-video/": ("guides/live-photo-save-as-video/index.html", "zh-CN"),
+    "/en/guides/live-photo-save-as-video/": ("en/guides/live-photo-save-as-video/index.html", "en"),
 }
 
 LANGUAGE_PAIRS = (
@@ -101,6 +103,7 @@ LANGUAGE_PAIRS = (
     ("/guides/live-photo-3-seconds/", "/en/guides/live-photo-3-seconds/"),
     ("/guides/live-photo-cover/", "/en/guides/live-photo-cover/"),
     ("/guides/live-photo-effects/", "/en/guides/live-photo-effects/"),
+    ("/guides/live-photo-save-as-video/", "/en/guides/live-photo-save-as-video/"),
 )
 
 MARKDOWN_PAGES = {
