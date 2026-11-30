@@ -61,3 +61,5 @@ The public TestFlight build 1.2 (5) includes six on-device media tools: video to
 - [Loop, Bounce, and Long Exposure for Live Photos guide](https://hugehard.app/en/guides/live-photo-effects/)
 - [实况照片怎么转成视频指南](https://hugehard.app/guides/live-photo-save-as-video/)
 - [Turn a Live Photo into a video guide](https://hugehard.app/en/guides/live-photo-save-as-video/)
+- [安卓或电脑上的视频做成实况照片指南](https://hugehard.app/guides/live-photo-from-android-or-computer/)
+- [Turn a video from Android or a computer into a Live Photo guide](https://hugehard.app/en/guides/live-photo-from-android-or-computer/)
