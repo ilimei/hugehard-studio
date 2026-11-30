@@ -35,13 +35,13 @@ Google Analytics 测量 ID 只在 `assets/site-analytics.js` 的单一配置项�
 
 ## TestFlight 公开外测状态
 
-截至 2026 年 10 月 22 日，App Store Connect 的 “Live Photo Public Beta” 公开测试群组中，TestFlight 1.2 (5) 状态为 Testing，邀请链接为 [https://testflight.apple.com/join/GK8ht2vv](https://testflight.apple.com/join/GK8ht2vv)。1.0 (2) 旧构建也仍在该群组；网站应以当前可安装的 1.2 (5) 为主。公开页面和网站 CTA 不需要展示测试员人数。
+截至 2026 年 11 月 30 日，TestFlight 1.2 (11) 已在 App Store Connect 的 “Live Photo Public Beta” 群组开始公开测试。该构建新增「动态墙纸」导出模式，网站入口使用现有的[公开测试邀请链接](https://testflight.apple.com/join/GK8ht2vv)。
 
-当前公开 TestFlight 1.2 (5) 支持 iOS 17 及以上，App 界面为简体中文，包含六项本机影像工具和截图交付助手。正式 App Store 1.2 版本截至 2026 年 10 月 22 日被拒；网站公共文案只说明当前 TestFlight 可加入、尚未在 App Store 上架，不披露拒审细节。网站的 TestFlight CTA 使用上述公开链接。
+当前公开 TestFlight 构建支持 iOS 17 及以上，界面支持简体中文、英语和俄语。构建包含六项本机影像工具和截图交付助手。App Store 版尚未上架。
 
 ## SEO 与语言版本维护
 
-2026 年 10 月 28 日 SEO 更新根据 GSC 查询补强已有的 iPhone video-to-GIF 与 4K video compression 指南，同时维护图片格式转换、裁剪及视频实况流程的产品内链。补充具体操作、已核验限制和明确标注的单次示例；不把单个示例结果写成普遍保证，也不为关键词新建薄内容页。TestFlight 入口仍指向公开版 1.2 (5)，不得描述为 App Store 下载。
+2026 年 10 月 28 日 SEO 更新根据 GSC 查询补强已有的 iPhone video-to-GIF 与 4K video compression 指南，同时维护图片格式转换、裁剪及视频实况流程的产品内链。补充具体操作、已核验限制和明确标注的单次示例；不把单个示例结果写成普遍保证，也不为关键词新建薄内容页。
 
 网站提供简体中文和英文两套页面。新增或修改成对页面时，按相同内容路径互链：中文在 `/` 与 `/apps/...`，英文在 `/en/` 与 `/en/apps/...`；教程对应放在 `/guides/` 和 `/en/guides/`。
 
@@ -49,7 +49,7 @@ Google Analytics 测量 ID 只在 `assets/site-analytics.js` 的单一配置项�
 - 每个中英文页面都设置指向自身的 canonical、对应语言的 `zh-Hans` 与 `en` alternate，以及指向中文对应页的 `x-default`。站内导航使用规范目录 URL 或实际 `.html` 文件地址，不链接 `index.html`。
 - `sitemap.xml` 只列出 canonical 的可索引页面；不要加入 `404.html`。`robots.txt` 保持正常开放抓取。
 - 结构化数据必须与可见文案一致：首页维护 `Organization` 与 `WebSite`，产品页使用 `WebPage`，并用共享 `Thing` 描述中文产品名与英文站点名称，教程维护 `Article` 与 `BreadcrumbList`。教程作者使用 HugeHard Studio，不添加虚构个人作者、价格、评分、下载链接或未经核实的统计。
-- 当前公开测试通过 TestFlight 1.2 (5) 提供；尚无已发布的 App Store 产品页和用户评分/评价，因此不标记 `SoftwareApplication` 富结果。Google 的该类富结果要求 `offers.price` 和 `rating` 或 `review`；待有可核实的公开商店资料后，再按[官方规范](https://developers.google.com/search/docs/appearance/structured-data/software-app)评估是否添加。
+- 当前公开测试通过 TestFlight 提供；尚无已发布的 App Store 产品页和用户评分/评价，因此不标记 `SoftwareApplication` 富结果。Google 的该类富结果要求 `offers.price` 和 `rating` 或 `review`；待有可核实的公开商店资料后，再按[官方规范](https://developers.google.com/search/docs/appearance/structured-data/software-app)评估是否添加。
 - 教程需根据当前产品行为核实步骤、数值和限制。页面日期与 Article schema 中的日期同步更新；变更中英文页面时，同时更新对应语言路径。
 - 搜索平台的站点验证、站点地图提交和收录状态需在平台中单独操作与核验；仅把带日期的平台返回状态记录在下文，不据此推断未检查页面的收录情况。
 
@@ -84,7 +84,7 @@ python3 -m http.server 8000
 - `index.html`：工作室首页。
 - `apps/this-pic-can-change/`：产品介绍、隐私政策和使用支持。
 - `en/` 与 `en/apps/this-pic-can-change/`：English 网站、产品、隐私与支持镜像。
-- `guides/`、`en/guides/`：中英七篇指南，覆盖照片裁剪/旋转、图片压缩、HEIC 转 JPG、视频转 GIF、视频压缩、视频转实况和截图交付。
+- `guides/`、`en/guides/`：中英实用指南，覆盖图片处理、视频处理、实况照片、动态墙纸导出和截图交付。
 - `llms.txt` 与四份 `index.md`：中英产品和视频转实况页面的精简机器可读资料。
 - `assets/video-to-live-photo-demo.mp4`：视频转实况指南引用的本地录屏素材。
 - `apps/this-pic-can-change/assets/video-compression-settings-v12.png` 与 `video-compression-result-v12-07.png`：视频压缩教程使用的真实设置和结果截图示例。

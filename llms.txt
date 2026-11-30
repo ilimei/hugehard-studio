@@ -1,8 +1,10 @@
 # HugeHard Studio
 
-> “这图能改” (English site name: “This Pic Can Change”) is an iPhone photo and video utility for iOS 17 and later. Images can be converted among HEIC, JPEG, PNG, and GIF, cropped, rotated, resized, or compressed. Video clips can be turned into GIFs or Live Photos; video compression is also available. The app interface is Simplified Chinese, and iPad runs the iPhone compatibility layout. Version 1.2 (5) is open for public TestFlight testing and is not on the App Store.
+> This Pic Can Change (Chinese name “这图能改”) is an iPhone photo and video utility for iOS 17 and later. It converts HEIC, JPEG, PNG, and GIF images and can crop, rotate, resize, or compress them. It turns video clips into GIFs or Live Photos and can compress videos. The app is available in Simplified Chinese, English, and Russian, and runs on iPad in iPhone compatibility mode. Public TestFlight build 1.2 (11) is available to install. The App Store version is not yet available.
 
-The public TestFlight build 1.2 (5) includes six on-device media tools: video to Live Photo, video compression, video to GIF, image compression, format conversion, and resizing. It also includes Screenshot Delivery, photo widgets, four games, and optional AI image generation and editing configured by the user. Ordinary image and video processing runs on device. Optional AI requests go to the configured provider, which may process submitted content and charge the user. Join the public TestFlight beta: [install version 1.2 (5)](https://testflight.apple.com/join/GK8ht2vv). Install TestFlight on iPhone first. Support: hugehardzhang@gmail.com.
+The public TestFlight build 1.2 (11) includes six on-device media tools: video to Live Photo, video compression, video to GIF, image compression, format conversion, and resizing. It also includes Screenshot Delivery, photo widgets, four games, and optional AI image generation and editing configured by the user. Ordinary image and video processing runs on device. Optional AI requests go to the configured provider, which may process submitted content and charge the user. Join the public TestFlight beta: [install version 1.2 (11)](https://testflight.apple.com/join/GK8ht2vv). Install TestFlight on iPhone first. Support: hugehardzhang@gmail.com.
+
+Build 1.2 (11) adds a Lock Screen output that makes a one-second, 60 fps portrait Live Photo from a video clip. Set the exported Live Photo as wallpaper in iOS Settings.
 
 ## Clean Markdown
 
@@ -63,3 +65,5 @@ The public TestFlight build 1.2 (5) includes six on-device media tools: video to
 - [Turn a Live Photo into a video guide](https://hugehard.app/en/guides/live-photo-save-as-video/)
 - [安卓或电脑上的视频做成实况照片指南](https://hugehard.app/guides/live-photo-from-android-or-computer/)
 - [Turn a video from Android or a computer into a Live Photo guide](https://hugehard.app/en/guides/live-photo-from-android-or-computer/)
+- [用《这图能改》的动态墙纸模式制作锁屏实况](https://hugehard.app/guides/video-to-live-photo-wallpaper/)
+- [Make a Live Photo wallpaper from video with This Pic Can Change](https://hugehard.app/en/guides/video-to-live-photo-wallpaper/)

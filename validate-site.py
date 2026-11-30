@@ -16,6 +16,11 @@ from urllib.parse import unquote, urlparse
 ROOT = Path(__file__).resolve().parent
 BASE = "https://hugehard.app"
 ICON = f"{BASE}/assets/app-icon.png"
+WALLPAPER_GUIDE_IMAGE = f"{BASE}/guides/video-to-live-photo-wallpaper/build-8-wallpaper-result.webp"
+SOCIAL_IMAGES = {
+    "/guides/video-to-live-photo-wallpaper/": WALLPAPER_GUIDE_IMAGE,
+    "/en/guides/video-to-live-photo-wallpaper/": WALLPAPER_GUIDE_IMAGE,
+}
 TESTFLIGHT_URL = "https://testflight.apple.com/join/GK8ht2vv"
 TESTFLIGHT_HTML_PLACEMENTS = {
     "/": "home_hero",
@@ -24,6 +29,8 @@ TESTFLIGHT_HTML_PLACEMENTS = {
     "/en/apps/this-pic-can-change/": "product_hero",
     "/guides/video-to-live-photo/": "live_photo_guide",
     "/en/guides/video-to-live-photo/": "live_photo_guide",
+    "/guides/video-to-live-photo-wallpaper/": "live_photo_guide",
+    "/en/guides/video-to-live-photo-wallpaper/": "live_photo_guide",
 }
 ANALYTICS_SCRIPT = "/assets/site-analytics.js"
 
@@ -79,6 +86,8 @@ ROUTES = {
     "/en/guides/live-photo-save-as-video/": ("en/guides/live-photo-save-as-video/index.html", "en"),
     "/guides/live-photo-from-android-or-computer/": ("guides/live-photo-from-android-or-computer/index.html", "zh-CN"),
     "/en/guides/live-photo-from-android-or-computer/": ("en/guides/live-photo-from-android-or-computer/index.html", "en"),
+    "/guides/video-to-live-photo-wallpaper/": ("guides/video-to-live-photo-wallpaper/index.html", "zh-CN"),
+    "/en/guides/video-to-live-photo-wallpaper/": ("en/guides/video-to-live-photo-wallpaper/index.html", "en"),
 }
 
 LANGUAGE_PAIRS = (
@@ -107,6 +116,7 @@ LANGUAGE_PAIRS = (
     ("/guides/live-photo-effects/", "/en/guides/live-photo-effects/"),
     ("/guides/live-photo-save-as-video/", "/en/guides/live-photo-save-as-video/"),
     ("/guides/live-photo-from-android-or-computer/", "/en/guides/live-photo-from-android-or-computer/"),
+    ("/guides/video-to-live-photo-wallpaper/", "/en/guides/video-to-live-photo-wallpaper/"),
 )
 
 MARKDOWN_PAGES = {
@@ -361,8 +371,9 @@ def main() -> int:
                 fail(errors, f"Expected one {field} on {route}")
         if parser.meta.get("og:url", [""])[0] != f"{BASE}{route}":
             fail(errors, f"og:url does not match canonical route {route}")
-        if parser.meta.get("og:image", [""])[0] != ICON or parser.meta.get("twitter:image", [""])[0] != ICON:
-            fail(errors, f"Social image must use the shared app icon on {route}")
+        expected_social_image = SOCIAL_IMAGES.get(route, ICON)
+        if any(parser.meta.get(field) != [expected_social_image] for field in ("og:image", "twitter:image")):
+            fail(errors, f"Social image must match the approved image on {route}")
         if parser.meta.get("twitter:card", [""])[0] != "summary":
             fail(errors, f"Expected Twitter summary card on {route}")
         if len(parser.canonicals) != 1 or parser.canonicals[0] != f"{BASE}{route}":
