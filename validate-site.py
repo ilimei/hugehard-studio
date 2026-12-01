@@ -88,6 +88,8 @@ ROUTES = {
     "/en/guides/live-photo-from-android-or-computer/": ("en/guides/live-photo-from-android-or-computer/index.html", "en"),
     "/guides/video-to-live-photo-wallpaper/": ("guides/video-to-live-photo-wallpaper/index.html", "zh-CN"),
     "/en/guides/video-to-live-photo-wallpaper/": ("en/guides/video-to-live-photo-wallpaper/index.html", "en"),
+    "/guides/live-photo-from-screen-recording/": ("guides/live-photo-from-screen-recording/index.html", "zh-CN"),
+    "/en/guides/live-photo-from-screen-recording/": ("en/guides/live-photo-from-screen-recording/index.html", "en"),
 }
 
 LANGUAGE_PAIRS = (
@@ -117,6 +119,7 @@ LANGUAGE_PAIRS = (
     ("/guides/live-photo-save-as-video/", "/en/guides/live-photo-save-as-video/"),
     ("/guides/live-photo-from-android-or-computer/", "/en/guides/live-photo-from-android-or-computer/"),
     ("/guides/video-to-live-photo-wallpaper/", "/en/guides/video-to-live-photo-wallpaper/"),
+    ("/guides/live-photo-from-screen-recording/", "/en/guides/live-photo-from-screen-recording/"),
 )
 
 MARKDOWN_PAGES = {

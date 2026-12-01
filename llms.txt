@@ -67,3 +67,5 @@ Build 1.2 (11) adds a Lock Screen output that makes a one-second, 60 fps portrai
 - [Turn a video from Android or a computer into a Live Photo guide](https://hugehard.app/en/guides/live-photo-from-android-or-computer/)
 - [用《这图能改》的动态墙纸模式制作锁屏实况](https://hugehard.app/guides/video-to-live-photo-wallpaper/)
 - [Make a Live Photo wallpaper from video with This Pic Can Change](https://hugehard.app/en/guides/video-to-live-photo-wallpaper/)
+- [屏幕录制做成实况照片指南](https://hugehard.app/guides/live-photo-from-screen-recording/)
+- [Turn an iPhone screen recording into a Live Photo guide](https://hugehard.app/en/guides/live-photo-from-screen-recording/)
