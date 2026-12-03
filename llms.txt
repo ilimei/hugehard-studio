@@ -71,3 +71,5 @@ Build 1.2 (11) adds a Lock Screen output that makes a one-second, 60 fps portrai
 - [Turn an iPhone screen recording into a Live Photo guide](https://hugehard.app/en/guides/live-photo-from-screen-recording/)
 - [实况照片变成静止照片指南](https://hugehard.app/guides/live-photo-to-still/)
 - [Turn a Live Photo into a still photo guide](https://hugehard.app/en/guides/live-photo-to-still/)
+- [实况照片怎么分享指南](https://hugehard.app/guides/live-photo-share/)
+- [Share a Live Photo without losing the motion guide](https://hugehard.app/en/guides/live-photo-share/)
