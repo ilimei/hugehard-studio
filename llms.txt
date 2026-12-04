@@ -73,3 +73,5 @@ Build 1.2 (11) adds a Lock Screen output that makes a one-second, 60 fps portrai
 - [Turn a Live Photo into a still photo guide](https://hugehard.app/en/guides/live-photo-to-still/)
 - [实况照片怎么分享指南](https://hugehard.app/guides/live-photo-share/)
 - [Share a Live Photo without losing the motion guide](https://hugehard.app/en/guides/live-photo-share/)
+- [抖音或 TikTok 视频做成实况照片指南](https://hugehard.app/guides/live-photo-from-douyin-or-tiktok/)
+- [Turn a TikTok or Douyin video into a Live Photo guide](https://hugehard.app/en/guides/live-photo-from-douyin-or-tiktok/)

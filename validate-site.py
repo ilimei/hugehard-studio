@@ -94,6 +94,8 @@ ROUTES = {
     "/en/guides/live-photo-to-still/": ("en/guides/live-photo-to-still/index.html", "en"),
     "/guides/live-photo-share/": ("guides/live-photo-share/index.html", "zh-CN"),
     "/en/guides/live-photo-share/": ("en/guides/live-photo-share/index.html", "en"),
+    "/guides/live-photo-from-douyin-or-tiktok/": ("guides/live-photo-from-douyin-or-tiktok/index.html", "zh-CN"),
+    "/en/guides/live-photo-from-douyin-or-tiktok/": ("en/guides/live-photo-from-douyin-or-tiktok/index.html", "en"),
 }
 
 LANGUAGE_PAIRS = (
@@ -126,6 +128,7 @@ LANGUAGE_PAIRS = (
     ("/guides/live-photo-from-screen-recording/", "/en/guides/live-photo-from-screen-recording/"),
     ("/guides/live-photo-to-still/", "/en/guides/live-photo-to-still/"),
     ("/guides/live-photo-share/", "/en/guides/live-photo-share/"),
+    ("/guides/live-photo-from-douyin-or-tiktok/", "/en/guides/live-photo-from-douyin-or-tiktok/"),
 )
 
 MARKDOWN_PAGES = {
