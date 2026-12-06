@@ -77,3 +77,5 @@ Build 1.2 (11) adds a Lock Screen output that makes a one-second, 60 fps portrai
 - [Turn a TikTok or Douyin video into a Live Photo guide](https://hugehard.app/en/guides/live-photo-from-douyin-or-tiktok/)
 - [实况照片在 Mac、Windows 或安卓上怎么查看指南](https://hugehard.app/guides/live-photo-view-on-mac-windows-or-android/)
 - [View a Live Photo on a Mac, Windows PC, or Android phone guide](https://hugehard.app/en/guides/live-photo-view-on-mac-windows-or-android/)
+- [实况照片占用空间太大怎么办指南](https://hugehard.app/guides/live-photo-storage/)
+- [Why Live Photos take so much space, and how to free storage guide](https://hugehard.app/en/guides/live-photo-storage/)
