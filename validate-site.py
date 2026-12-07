@@ -100,6 +100,8 @@ ROUTES = {
     "/en/guides/live-photo-view-on-mac-windows-or-android/": ("en/guides/live-photo-view-on-mac-windows-or-android/index.html", "en"),
     "/guides/live-photo-storage/": ("guides/live-photo-storage/index.html", "zh-CN"),
     "/en/guides/live-photo-storage/": ("en/guides/live-photo-storage/index.html", "en"),
+    "/guides/live-photo-sticker/": ("guides/live-photo-sticker/index.html", "zh-CN"),
+    "/en/guides/live-photo-sticker/": ("en/guides/live-photo-sticker/index.html", "en"),
 }
 
 LANGUAGE_PAIRS = (
@@ -135,6 +137,7 @@ LANGUAGE_PAIRS = (
     ("/guides/live-photo-from-douyin-or-tiktok/", "/en/guides/live-photo-from-douyin-or-tiktok/"),
     ("/guides/live-photo-view-on-mac-windows-or-android/", "/en/guides/live-photo-view-on-mac-windows-or-android/"),
     ("/guides/live-photo-storage/", "/en/guides/live-photo-storage/"),
+    ("/guides/live-photo-sticker/", "/en/guides/live-photo-sticker/"),
 )
 
 MARKDOWN_PAGES = {

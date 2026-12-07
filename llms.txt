@@ -79,3 +79,5 @@ Build 1.2 (11) adds a Lock Screen output that makes a one-second, 60 fps portrai
 - [View a Live Photo on a Mac, Windows PC, or Android phone guide](https://hugehard.app/en/guides/live-photo-view-on-mac-windows-or-android/)
 - [实况照片占用空间太大怎么办指南](https://hugehard.app/guides/live-photo-storage/)
 - [Why Live Photos take so much space, and how to free storage guide](https://hugehard.app/en/guides/live-photo-storage/)
+- [实况照片怎么做成实况贴纸指南](https://hugehard.app/guides/live-photo-sticker/)
+- [How to turn a Live Photo into a Live Sticker guide](https://hugehard.app/en/guides/live-photo-sticker/)

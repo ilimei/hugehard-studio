@@ -1,0 +1,271 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f4f0e7">
+  <meta name="description" content="想做会动的实况贴纸，需要先有一张实况照片。《这图能改》只负责把视频转成实况并保存到相册；提取主体、做成贴纸是 iOS“照片”和“信息”的功能。本 App 不能直接制作或发送贴纸。">
+  <link rel="canonical" href="https://hugehard.app/guides/live-photo-sticker/">
+  <link rel="alternate" hreflang="zh-Hans" href="https://hugehard.app/guides/live-photo-sticker/">
+  <link rel="alternate" hreflang="en" href="https://hugehard.app/en/guides/live-photo-sticker/">
+  <link rel="alternate" hreflang="x-default" href="https://hugehard.app/guides/live-photo-sticker/">
+  <meta property="og:type" content="article">
+  <meta property="og:site_name" content="HugeHard Studio">
+  <meta property="og:locale" content="zh_CN">
+  <meta property="og:title" content="实况照片怎么做成实况贴纸：从视频到动态贴纸｜这图能改">
+  <meta property="og:description" content="想做会动的实况贴纸，需要先有一张实况照片。《这图能改》只负责把视频转成实况并保存到相册；提取主体、做成贴纸是 iOS“照片”和“信息”的功能。本 App 不能直接制作或发送贴纸。">
+  <meta property="og:url" content="https://hugehard.app/guides/live-photo-sticker/">
+  <meta property="og:image" content="https://hugehard.app/assets/app-icon.png">
+  <meta property="og:image:alt" content="这图能改 App 图标">
+  <meta property="article:published_time" content="2026-12-07">
+  <meta property="article:modified_time" content="2026-12-07">
+  <meta name="twitter:card" content="summary">
+  <meta name="twitter:title" content="实况照片怎么做成实况贴纸：从视频到动态贴纸｜这图能改">
+  <meta name="twitter:description" content="想做会动的实况贴纸，需要先有一张实况照片。《这图能改》只负责把视频转成实况并保存到相册；提取主体、做成贴纸是 iOS“照片”和“信息”的功能。本 App 不能直接制作或发送贴纸。">
+  <meta name="twitter:image" content="https://hugehard.app/assets/app-icon.png">
+  <meta name="twitter:image:alt" content="这图能改 App 图标">
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="/assets/styles.css">
+  <title>实况照片怎么做成实况贴纸：从视频到动态贴纸｜这图能改</title>
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Article",
+      "headline": "实况照片怎么做成实况贴纸：从视频到动态贴纸",
+      "description": "想做会动的实况贴纸，需要先有一张实况照片。《这图能改》只负责把视频转成实况并保存到相册；提取主体、做成贴纸是 iOS“照片”和“信息”的功能。本 App 不能直接制作或发送贴纸。",
+      "image": "https://hugehard.app/assets/app-icon.png",
+      "datePublished": "2026-12-07",
+      "dateModified": "2026-12-07",
+      "author": {
+        "@type": "Organization",
+        "name": "HugeHard Studio",
+        "url": "https://hugehard.app/"
+      },
+      "publisher": {
+        "@type": "Organization",
+        "name": "HugeHard Studio",
+        "url": "https://hugehard.app/"
+      },
+      "mainEntityOfPage": {
+        "@type": "WebPage",
+        "@id": "https://hugehard.app/guides/live-photo-sticker/"
+      },
+      "inLanguage": "zh-CN"
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "首页",
+          "item": "https://hugehard.app/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "实用指南",
+          "item": "https://hugehard.app/guides/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "实况照片做贴纸",
+          "item": "https://hugehard.app/guides/live-photo-sticker/"
+        }
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "《这图能改》能直接做成实况贴纸吗？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "不能。App 只把已经能在“照片”里播放的视频转成实况，并保存到图库。提取主体、添加贴纸、在“信息”里发送，都是之后在 iOS 里完成的系统功能。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "为什么要用实况照片，而不是普通照片？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Apple 的说明是：可以用照片中的主体制作贴纸，也可以用实况照片中的主体制作动态贴纸。若要创建会动的实况贴纸，应使用实况照片。普通静图通常只能做成不会动的贴纸。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "做出来的贴纸会不会带上原视频里的声音？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Apple 的贴纸说明没有写贴纸会播放原片里的声音，本篇也不把它说成带声音的功能。在 App 里，声音只是生成实况时的一项独立设置；做成贴纸用的是实况里的主体，以及“添加效果”里能否打开实况照片动画。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "贴纸不会动，或者对方看不到，是什么原因？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "先确认源文件是实况，并且在“照片”里按住会播放；再检查“添加效果”里有没有把实况照片动画关掉。如果是发出去之后对方看不到更新，Apple 说明你和收件人需要使用 iOS 17.2、iPadOS 17.2、macOS 14.1、watchOS 10.2、visionOS 1 或更高版本。按住主体却分不出来时，换一段主体更清楚的片段再生成一次。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "这些贴纸会同步到其他设备吗？只能用在“信息”里吗？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "贴纸会与 iCloud 同步，因此在登录相同 Apple 账户的 iPhone、iPad、Mac 和 Apple Vision Pro 上也可以使用。Apple 还说明，它们可以用来装饰信息、照片和备忘录等，并可从屏幕键盘或“标记”工具里取用。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "微信或小红书能直接用这种 iOS 实况贴纸吗？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "本篇没有把这些步骤套用到微信或小红书，因为未核实那些第三方 App 会接收或播放这种贴纸。它们有各自的贴纸能力。若要把完整的实况照片发到微信或小红书，请看这两篇已有指南，而不是套用贴纸步骤。"
+          }
+        }
+      ]
+    }
+  ]
+}
+  </script>
+</head>
+<body>
+  <a class="skip-link" href="#main">跳到主要内容</a>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="/"><img src="/assets/app-icon-192.webp" alt="" width="192" height="192"><span>HugeHard Studio<small>实用指南</small></span></a>
+      <nav class="site-nav" aria-label="主要导航">
+        <a href="/">工作室</a><a href="/apps/this-pic-can-change/">这图能改</a><a href="/guides/">实用指南</a>
+        <a href="/apps/this-pic-can-change/support.html">使用支持</a>
+        <a class="language-link" href="/en/guides/live-photo-sticker/" lang="en">English</a>
+      </nav>
+    </div>
+  </header>
+  <main id="main" class="container document-page">
+    <article class="prose">
+      <nav class="breadcrumbs" aria-label="面包屑"><ol><li><a href="/">首页</a></li><li><a href="/guides/">实用指南</a></li><li aria-current="page">实况照片做贴纸</li></ol></nav>
+      <p class="eyebrow">实用指南 · 2026年12月7日</p>
+      <h1>实况照片怎么做成实况贴纸：从视频到动态贴纸</h1>
+      <p class="article-meta">作者与维护：HugeHard Studio · 更新于 2026年12月7日 · 适用于《这图能改》v1.2 系列生成并保存到“照片”的实况；制作和发送贴纸的步骤依据 Apple 官方说明，界面用词可能随系统版本变化，以设备上的实际显示为准</p>
+      <p class="lead">想做会动的实况贴纸，需要先有一张实况照片。用《这图能改》可以把视频里的一小段转成实况并保存到相册；把主体提出来、做成贴纸，则是之后在 iOS“照片”或“信息”里完成的系统功能。本 App 不能直接制作贴纸，也不能替你发送信息。</p>
+
+      <h2>开始前先弄清几件事</h2>
+      <ul>
+        <li>《这图能改》只在 iPhone（iOS 17 或更高版本）上，把已经能在“照片”App 里播放的视频转成实况，并保存到图库。它不会提取主体、不会生成贴纸，也不会打开“信息”或把贴纸发出去。</li>
+        <li>Apple 的说明是：在“照片”App 中，可以用照片中的主体制作贴纸，也可以用实况照片中的主体制作动态贴纸。若要创建会动的实况贴纸，应使用实况照片。</li>
+        <li>普通静图通常只能做成不会动的贴纸。如果你现在只有一段普通视频，需要先转成实况，再去做贴纸。</li>
+        <li>做成贴纸、在对话里发送或贴到气泡上，都是 iOS 的系统功能，效果由系统决定。Apple 还说明：你和收件人需要使用 iOS 17.2、iPadOS 17.2、macOS 14.1、watchOS 10.2、visionOS 1 或更高版本，才能看到这些贴纸更新。</li>
+        <li>请只使用自己拍摄或已获得授权的内容。</li>
+      </ul>
+
+      <h2>如果还没有实况照片</h2>
+      <p>相册里如果还没有合适的实况，先在《这图能改》里生成一张。完整转换步骤见<a href="/guides/video-to-live-photo/">视频转实况照片教程</a>。若打算随后做贴纸，选片段时可以多留意主体是否清楚、动作是否主要发生在主体上。</p>
+      <ol class="guide-steps">
+        <li>打开《这图能改》，在“工作台”选择“照片或视频”，导入已经能在“照片”里播放的视频；进入编辑器后，在底部选择“实况”。长边超过 4,096 像素的视频会显示不支持。</li>
+        <li>在“片段”里标出最长 3 秒、主体清楚的那一段。尽量让人物、宠物或物体与背景分开，动作也最好来自主体本身，而不是镜头大幅晃动。怎么从更长的视频里选这一段，见<a href="/guides/live-photo-3-seconds/">视频转实况为什么最长 3 秒</a>。</li>
+        <li>在“封面”里选一帧仍然好看的静帧。贴纸在尚未播放，或把实况动画关掉时，常常先看到这一帧。怎么选见<a href="/guides/live-photo-cover/">视频转实况怎么选封面</a>。</li>
+        <li>按需要选择画质和声音。画质与声音是两项独立设置；Apple 的贴纸说明没有写贴纸会不会播放原片里的声音，本篇也不把它说成带声音的功能。</li>
+        <li>点击生成，在预览里确认静帧和动态，再保存到照片图库。转换在 iPhone 本机完成，不会覆盖原来的视频，也不会把视频上传到 App 开发者服务器。</li>
+      </ol>
+
+      <figure class="guide-screenshot">
+        <div class="shot-frame"><img src="/apps/this-pic-can-change/assets/v12-03-live-cover-804.webp" alt="《这图能改》视频编辑器的实况封面面板：显示片段、封面、画质、声音和裁剪选项，当前封面位于片段内 1.5 秒" width="804" height="1748" loading="lazy" decoding="async"></div>
+        <figcaption>v1.2 系列“实况”模式面板示例（简体中文界面）：先在这里生成并保存实况，再去“照片”或“信息”里做成贴纸。</figcaption>
+      </figure>
+
+      <h2>先在“照片”里确认这张实况会动</h2>
+      <p>做贴纸之前，先确认源文件本身是实况，并且按住时会播放。打开“照片”App，轻点“精选集”，滚动到“媒体类型”，再轻点“实况照片”，打开刚保存的那一张，按住屏幕看会不会动。如果这里就不会动，先按<a href="/guides/live-photo-not-moving/">实况照片不动排查</a>检查，不要急着提取主体。</p>
+
+      <h2>方法一：在“照片”App 里做成贴纸</h2>
+      <p>这是最直接的做法。步骤依据 Apple《<a href="https://support.apple.com/zh-cn/guide/iphone/iph9b4106303/ios">在 iPhone 上用照片制作贴纸</a>》。</p>
+      <ol class="guide-steps">
+        <li>在 iPhone 上前往“照片”App，轻点这张实况照片，在全屏幕视图中打开它。</li>
+        <li>按住要做成贴纸的主体，然后松开。系统会尝试把主体从背景中分出来。</li>
+        <li>轻点“添加贴纸”。贴纸会出现在贴纸菜单里；使用 iPhone 屏幕键盘或“标记”工具时可以找到它。</li>
+        <li>轻点“添加效果”，可以应用“外框”或“漫画”等视觉效果，也可以打开或关闭实况照片动画。若希望贴纸会动，请确认动画是打开的。</li>
+        <li>关闭贴纸菜单。Apple 也提示：这些贴纸可以用来装饰照片，步骤见“照片”里的编辑说明。</li>
+      </ol>
+      <p>如果按住后没有出现可添加的主体，多半是画面里主体不够清楚，或和背景分不太开。可以回到《这图能改》换一段主体更突出的片段，重新生成后再试。不要使用来路不明的第三方抠图工具去处理这张实况。</p>
+
+      <h2>方法二：在“信息”App 里创建实况贴纸</h2>
+      <p>也可以直接在对话里制作。步骤依据 Apple《<a href="https://support.apple.com/zh-cn/guide/iphone/iph37b0bfe7b/ios">在 iPhone 上的“信息”中发送贴纸</a>》。文档里部分按钮以图标显示，具体位置以手机上的实际界面为准。</p>
+      <ol class="guide-steps">
+        <li>在 iPhone 上前往“信息”App，打开一个对话。</li>
+        <li>打开“贴纸”，再进入新建贴纸的入口。</li>
+        <li>选择刚才保存的那张实况照片。Apple 的提示是：若要创建动态实况贴纸，请使用实况照片。</li>
+        <li>若要添加效果，轻点“添加效果”，选取一个选项（如“漫画”或“闪亮”），再确认。</li>
+      </ol>
+
+      <h2>方法三：在键盘上制作贴纸</h2>
+      <p>在支持的 App 里输入文字时，也可以从图库制作贴纸。步骤依据 Apple《<a href="https://support.apple.com/zh-cn/guide/iphone/iph69df21ec5/ios">通过 iPhone 键盘添加表情符号、拟我表情和贴纸</a>》。</p>
+      <ol class="guide-steps">
+        <li>轻点文本栏，切换到表情符号键盘。</li>
+        <li>进入制作贴纸的入口。若要搜索图库，可在屏幕顶部的搜索栏输入关键词，或按“人物”“动物”等类别浏览。</li>
+        <li>Apple 同样提示：若要创建会动的实况贴纸，请使用实况照片。</li>
+        <li>轻点要使用的实况照片，再轻点“添加贴纸”。贴纸会自动添加到贴纸集中。</li>
+      </ol>
+
+      <h2>做成之后怎么用、怎么同步和删除</h2>
+      <p>按 Apple 的说明，这些贴纸可以用来装饰信息、照片和备忘录等，也可在屏幕键盘或“标记”工具里取用。</p>
+      <ul>
+        <li>在“信息”里发送：打开对话，进入“贴纸”，再选择你或朋友制作的实况贴纸。也可以把贴纸拖到信息气泡上，并用两根手指调整角度和大小；还可以按住一条信息，使用“附加贴纸”，让贴纸出现在气泡一角。</li>
+        <li>贴纸会与 iCloud 同步，因此在登录相同 Apple 账户的 iPhone、iPad、Mac 和 Apple Vision Pro 上也可以使用。</li>
+        <li>如果喜欢别人发给你的实况贴纸，可以按住贴纸后保存：信息中发送的贴纸，轻点“保存到贴纸”；贴在气泡上的，轻点“贴纸详细信息”，再轻点“保存”。</li>
+        <li>删除自己的贴纸：按 Apple 的说明，在“照片”App 中打开一张照片，进入贴纸菜单，按住要删除的贴纸，然后轻点“移除”。文档里部分步骤以图标表示，以手机上的实际界面为准。</li>
+      </ul>
+      <p>这和直接把整张实况照片发给对方不是同一件事。若要把完整的实况发送出去并保留动态，见<a href="/guides/live-photo-share/">实况照片怎么分享还不丢失动态</a>。</p>
+
+      <h2>贴纸不会动、提取失败或对方看不到时</h2>
+      <ul>
+        <li>先确认源文件是实况，并且在“照片”里按住会播放。如果源实况本身不动，贴纸通常也不会出现预期中的动画。</li>
+        <li>检查“添加效果”里有没有把实况照片动画关掉。</li>
+        <li>按住主体却分不出来时，换一段主体更清楚、背景更干净的片段再生成一次。</li>
+        <li>如果是发出去之后对方看不到贴纸或看不到更新，核对双方系统版本是否满足 Apple 写明的要求（iOS 17.2 及对应的其他系统版本）。</li>
+        <li>循环播放、来回播放和长曝光是“照片”里给实况本身加的效果，和做成贴纸不是同一步；不要假定加过这些效果后，贴纸就一定会同样循环或来回播放。这些效果的说明见<a href="/guides/live-photo-effects/">实况照片怎么循环播放、来回播放和做长曝光</a>。</li>
+        <li>微信、小红书等第三方 App 有各自的贴纸能力，本篇没有把 iOS 实况贴纸的步骤套用到那些 App 上，因为未核实它们会接收或播放这种贴纸。</li>
+      </ul>
+      <p>以上路径里的用词可能随 iOS 版本变化，以手机上的实际显示为准。</p>
+
+      <section aria-labelledby="faq-title">
+        <h2 id="faq-title">常见问题</h2>
+        <div class="faq-list">
+          <div class="faq-item">
+            <h3>《这图能改》能直接做成实况贴纸吗？</h3>
+            <p>不能。App 只把已经能在“照片”里播放的视频转成实况，并保存到图库。提取主体、添加贴纸、在“信息”里发送，都是之后在 iOS 里完成的系统功能。</p>
+          </div>
+          <div class="faq-item">
+            <h3>为什么要用实况照片，而不是普通照片？</h3>
+            <p>Apple 的说明是：可以用照片中的主体制作贴纸，也可以用实况照片中的主体制作动态贴纸。若要创建会动的实况贴纸，应使用实况照片。普通静图通常只能做成不会动的贴纸。</p>
+          </div>
+          <div class="faq-item">
+            <h3>做出来的贴纸会不会带上原视频里的声音？</h3>
+            <p>Apple 的贴纸说明没有写贴纸会播放原片里的声音，本篇也不把它说成带声音的功能。在 App 里，声音只是生成实况时的一项独立设置；做成贴纸用的是实况里的主体，以及“添加效果”里能否打开实况照片动画。</p>
+          </div>
+          <div class="faq-item">
+            <h3>贴纸不会动，或者对方看不到，是什么原因？</h3>
+            <p>先确认源文件是实况，并且在“照片”里按住会播放；再检查“添加效果”里有没有把实况照片动画关掉。如果是发出去之后对方看不到更新，Apple 说明你和收件人需要使用 iOS 17.2、iPadOS 17.2、macOS 14.1、watchOS 10.2、visionOS 1 或更高版本。按住主体却分不出来时，换一段主体更清楚的片段再生成一次。</p>
+          </div>
+          <div class="faq-item">
+            <h3>这些贴纸会同步到其他设备吗？只能用在“信息”里吗？</h3>
+            <p>贴纸会与 iCloud 同步，因此在登录相同 Apple 账户的 iPhone、iPad、Mac 和 Apple Vision Pro 上也可以使用。Apple 还说明，它们可以用来装饰信息、照片和备忘录等，并可从屏幕键盘或“标记”工具里取用。</p>
+          </div>
+          <div class="faq-item">
+            <h3>微信或小红书能直接用这种 iOS 实况贴纸吗？</h3>
+            <p>本篇没有把这些步骤套用到微信或小红书，因为未核实那些第三方 App 会接收或播放这种贴纸。它们有各自的贴纸能力。若要把完整的实况照片发到微信或小红书，请看这两篇已有指南，而不是套用贴纸步骤。</p>
+          </div>
+        </div>
+      </section>
+      <p>相关阅读：<a href="/guides/video-to-live-photo/">视频转实况照片教程</a>、<a href="/guides/live-photo-cover/">视频转实况怎么选封面</a>、<a href="/guides/live-photo-3-seconds/">视频转实况为什么最长 3 秒</a>、<a href="/guides/live-photo-share/">实况照片怎么分享还不丢失动态</a>、<a href="/guides/live-photo-effects/">实况照片怎么循环播放、来回播放和做长曝光</a>、<a href="/guides/live-photo-not-moving/">实况照片不动排查</a>、<a href="/guides/live-photo-wechat/">视频做成实况发朋友圈</a>、<a href="/guides/live-photo-xiaohongshu/">视频做成小红书实况图</a>。更多信息见<a href="/apps/this-pic-can-change/">产品介绍</a>和<a href="/apps/this-pic-can-change/support.html">使用支持</a>。在“照片”里制作贴纸，参考 Apple《<a href="https://support.apple.com/zh-cn/guide/iphone/iph9b4106303/ios">在 iPhone 上用照片制作贴纸</a>》；在“信息”里发送和创建实况贴纸，见《<a href="https://support.apple.com/zh-cn/guide/iphone/iph37b0bfe7b/ios">在 iPhone 上的“信息”中发送贴纸</a>》；通过键盘制作贴纸，见《<a href="https://support.apple.com/zh-cn/guide/iphone/iph69df21ec5/ios">通过 iPhone 键盘添加表情符号、拟我表情和贴纸</a>》。</p>
+    </article>
+  </main>
+  <footer class="site-footer">
+    <div class="container footer-inner"><span class="footer-brand">HugeHard Studio · 这图能改</span><nav class="footer-links" aria-label="页脚导航"><a href="/">工作室首页</a><a href="/apps/this-pic-can-change/">产品介绍</a><a href="/guides/">实用指南</a><a href="mailto:hugehardzhang@gmail.com">联系客服</a></nav></div>
+  </footer>
+  <script defer src="/assets/site-analytics.js"></script>
+</body>
+</html>
